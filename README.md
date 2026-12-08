@@ -1,8 +1,5 @@
 # Microsoft Entra ID Administration & Security Lab
 
-**Project status:** In Progress  
-**Platform:** Microsoft Entra ID Free  
-**Focus:** Identity and Access Management (IAM), User Lifecycle, Group Management, Least Privilege, MFA and Authentication Troubleshooting
 
 ## 1. Project Overview
 
@@ -25,14 +22,9 @@ This project is a hands-on practical lab designed to understand and practise Mic
 
 | Component | Configuration |
 |---|---|
-| Identity platform | Microsoft Entra ID |
-| Edition | Free |
-| Tenant | Existing learning tenant |
 | Administrative identity | Existing Global Administrator |
 | Standard test users | Asha Nair, Kiran Kumar, Meera Das |
-| Disposable identity | Test Disposable |
 | IT security group | SG-IT-Support |
-| HR security group | SG-HR-Users |
 | Security Defaults | Enabled |
 | Group membership | Assigned |
 

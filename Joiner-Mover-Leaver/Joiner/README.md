@@ -18,6 +18,7 @@ Practice onboarding a new employee by creating a user account and reviewing the 
 4. `#4 MFA registration (Joiner).png`
 5. `#5 MFA (Joiner).png`
 6. `#6 Logging in with new user acc.png`
+7. `#7 Users in tenant.png`
 
 ## Key Learning
-Understood the basic joiner workflow: user creation, security configuration, MFA registration, and initial sign-in verification.
+Understood the basic joiner workflow: user creation, security configuration, MFA registration and initial sign-in verification.
